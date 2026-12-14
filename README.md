@@ -5,7 +5,7 @@ Code and labels for the paper
 > **Maize seedling detection range from a forward-looking camera: minimum labelled plant size, labelling resolution and test-time input resolution**
 > Manh V. Hoang, Nam Do, Hanh T. Bui and Thang M. Pham. Manuscript submitted to *Smart Agricultural Technology*.
 
-The code trains every detector of the study, runs inference, scores the detections and writes the output tables listed below from the released frames and labels. The isotonic contrasts and the recovered shares of the paper are computed from these tables by a script that is not part of this release (Supplementary Table S20 of the paper).
+The code trains every detector of the study, runs inference, scores the detections and writes the output tables listed below from the released frames and labels. The isotonic contrasts and the recovered shares of the paper are computed from these tables by a script that is not part of this release, as described in Sections 2.5 and 2.6 and Supplementary Section S4 of the paper.
 
 ## Contents
 
