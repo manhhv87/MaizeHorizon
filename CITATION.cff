@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, the labels or the frames, please cite the article and the archived release."
+message: "If you use this code, the labels or the frames, please cite this release."
 type: software
 title: "Maize seedling detection range from a forward-looking camera: code, labels and frames"
 version: 1.0.0
@@ -28,21 +28,3 @@ keywords:
   - "image resolution"
   - "YOLO"
   - "agricultural robotics"
-preferred-citation:
-  type: article
-  title: "Maize seedling detection range from a forward-looking camera: minimum labelled plant size, labelling resolution and test-time input resolution"
-  journal: "Smart Agricultural Technology"
-  status: submitted
-  authors:
-    - family-names: Hoang
-      given-names: Manh V.
-      affiliation: "University of Engineering and Technology, Vietnam National University, Hanoi"
-    - family-names: Do
-      given-names: Nam
-      affiliation: "University of Engineering and Technology, Vietnam National University, Hanoi"
-    - family-names: Bui
-      given-names: Hanh T.
-      affiliation: "Faculty of Fundamental Science, Phenikaa University"
-    - family-names: Pham
-      given-names: Thang M.
-      affiliation: "University of Engineering and Technology, Vietnam National University, Hanoi"
