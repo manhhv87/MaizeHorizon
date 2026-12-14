@@ -1,0 +1,6 @@
+frames/
+weights/
+runs/
+results/
+__pycache__/
+*.pyc
