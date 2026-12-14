@@ -3,6 +3,7 @@ message: "If you use this code, the labels or the frames, please cite the articl
 type: software
 title: "Maize seedling detection range from a forward-looking camera: code, labels and frames"
 version: 1.0.0
+doi: 10.5281/zenodo.25200132
 repository-code: "https://github.com/manhhv87/MaizeHorizon"
 license:
   - AGPL-3.0-only

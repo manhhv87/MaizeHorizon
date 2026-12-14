@@ -17,7 +17,7 @@ The code trains every detector of the study, runs inference, scores the detectio
 | `requirements.txt` | The package versions used for the paper. |
 | `LICENSE`, `LICENSE-CC-BY-4.0.txt`, `CITATION.cff` | The licence texts (see Licence) and the citation metadata. |
 
-The frames are not stored in this repository. They will be archived on Zenodo with a copy of this release, and the record will be linked here:
+The frames are not stored in this repository. They are archived on Zenodo with a copy of this release (https://doi.org/10.5281/zenodo.25200132):
 
 | File | Content |
 |---|---|
@@ -90,6 +90,7 @@ The code (`code/`) is licensed under the GNU Affero General Public License v3.0 
 
 ## Citation
 
-Please cite the article:
+Please cite the article and the archived release:
 
-Hoang, M.V., Do, N., Bui, H.T., Pham, T.M. Maize seedling detection range from a forward-looking camera: minimum labelled plant size, labelling resolution and test-time input resolution. Manuscript submitted to *Smart Agricultural Technology*.
+- Hoang, M.V., Do, N., Bui, H.T., Pham, T.M. Maize seedling detection range from a forward-looking camera: minimum labelled plant size, labelling resolution and test-time input resolution. Manuscript submitted to *Smart Agricultural Technology*.
+- Hoang, M.V., Do, N., Bui, H.T., Pham, T.M. Maize seedling detection range from a forward-looking camera: code, labels and frames, version 1.0.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.25200132
