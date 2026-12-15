@@ -89,4 +89,4 @@ The code (`code/`) is licensed under the GNU Affero General Public License v3.0 
 
 Please cite the archived release:
 
-Hoang, M.V., Do, N., Bui, H.T., Pham, T.M. Maize seedling detection range from a forward-looking camera: code, labels and frames, version 1.0.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.25200132
+Pham, T.M., Do, N., Bui, H.T., Hoang, M.V. Maize seedling detection range from a forward-looking camera: code, labels and frames, version 1.0.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.25200132

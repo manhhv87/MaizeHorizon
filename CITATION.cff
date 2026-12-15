@@ -9,8 +9,8 @@ license:
   - AGPL-3.0-only
   - CC-BY-4.0
 authors:
-  - family-names: Hoang
-    given-names: Manh V.
+  - family-names: Pham
+    given-names: Thang M.
     affiliation: "University of Engineering and Technology, Vietnam National University, Hanoi"
   - family-names: Do
     given-names: Nam
@@ -18,8 +18,8 @@ authors:
   - family-names: Bui
     given-names: Hanh T.
     affiliation: "Faculty of Fundamental Science, Phenikaa University"
-  - family-names: Pham
-    given-names: Thang M.
+  - family-names: Hoang
+    given-names: Manh V.
     affiliation: "University of Engineering and Technology, Vietnam National University, Hanoi"
 keywords:
   - "maize (Zea mays)"
